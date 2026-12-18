@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Камень, ножницы, бумага</h1>
+
+    <div class="choices" aria-label="Выбор игрока">
+      <button class="choice-button" type="button" data-choice="rock">🪨 Камень</button>
+      <button class="choice-button" type="button" data-choice="scissors">✂️ Ножницы</button>
+      <button class="choice-button" type="button" data-choice="paper">📄 Бумага</button>
+    </div>
+
+    <section class="game-info" aria-live="polite">
+      <p id="player-choice">Выбор игрока: —</p>
+      <p id="computer-choice">Выбор компьютера: —</p>
+      <p id="round-result" class="round-result">Сделайте первый ход!</p>
+    </section>
+
+    <section class="scoreboard" aria-label="Счёт игры">
+      <p>Счёт игрока: <strong id="player-score">0</strong></p>
+      <p>Счёт компьютера: <strong id="computer-score">0</strong></p>
+      <p>Раундов сыграно: <strong id="round-count">0</strong></p>
+    </section>
+
+    <section class="history-section">
+      <h2>История игры</h2>
+      <ul id="history"></ul>
+    </section>
+
+    <button id="restart-button" type="button">Начать заново</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
